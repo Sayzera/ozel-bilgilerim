@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Özel Bilgilerim",
+  "version": "0.1.0",
+  "description": "Şifre ve kart gibi özel bilgileri güvenle şifreleyip saklayın.",
+  "action": {
+    "default_title": "Özel Bilgilerim",
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage"]
+}
+
